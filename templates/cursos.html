@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="../static/img/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="../static/css/normalize.css">
+    <link rel="stylesheet" href="../static/css/estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-ChzDzmAA9T+yD9dwrkcYj6TF4tE0Gm57EREhN6OZwWcoVGI465nnY5D2vT6KZj01PAXqr+wc" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script defer src="../static/js/script.js"></script>
+    <script src="https://kit.fontawesome.com/b59a24b53b.js" crossorigin="anonymous"></script>
+    
+    <title>Cursos</title>
+</head>
+
+<body>
+    <header class="headerPage">
+      <a href="index.html"> <img class="logoHeader" src="../static/img/logo.png" alt="logo Empresa"></a>
+    </header>
+    <nav class="navBar">
+      <li><a href="{{ url_for('index') }}" id="index">Inicio</a></li>
+      <li><a href="{{ url_for('conocenos') }}" id="conocenos">Conócenos</a></li>
+      <li><a href="{{ url_for('cursos') }}" id="cursos"><span>Cursos</span></a></li>
+      <li><a href="{{ url_for('emprendedores') }}" id="emprendedores">Emprendedores</a></li>
+      <li><a href="{{ url_for('contacto') }}" id="contacto">Contacto</a></li>
+    </nav>
+
+    <section class="columna1">
+      <h1>Porcentaje de Negocios creado cada año </h1>
+      <h2>Gráfica de área</h2>
+      <img src="/static/graficoArea.png" alt="Gráfica de Líneas" width="600" height="400">
+      <p>Fuente: Datos GEM (2019)</p>
+    </section>
+
+    <h2 class="tituloCursos">CURSOS DE EMPRENDIMIENTO RECOMENDADOS</h2>
+      <div class="containerCursos">
+        <div class="columnCurso">
+          <div class="img-container">
+            <h3 class="img-title">CLAVES PARA EMPEZAR UN NEGOCIO <br> EN APRENDE GRATIS</h3>
+            <img class="imgCursos" width="320" height="240" src="../static/img/cursos1.PNG" width="320" height="240" alt="imagen curso1">
+            <p>
+              Aprende los conceptos básicos para emprender,
+              sin importar tu experiencia, <br> 
+              y encuentra ejemplos prácticos para <br> 
+              aplicar en tu negocio.
+            </p>
+            
+            <a href="https://acortar.link/slpSSK" target="_blank">Ver completo Aqui</a>
+          </div>
+        </div>
+        <div class="columnCurso">
+          <div class="img-container">
+            <h3 class="img-title">CURSO DE EMPRENDIMIENTO <br> FUNDACIÓN TELEFÓNICA</h3>
+            <img class="imgCursos" width="320" height="240" src="../static/img/cursos2.PNG" alt="imagen curso2">
+            <p>
+              Con este curso puedes aprender emprendimiento de una manera <br> 
+              responsable y sostenible, fomentando <br> 
+              el trabajo en equipo y con un impacto <br> 
+              social positivo.
+            </p>
+            <a href="https://acortar.link/AzWAP3" target="_blank">Ver completo Aqui</a>
+          </div>
+        </div>
+        <div class="columnCurso">
+          <div class="img-container">
+            <h3 class="img-title">CURSO DE EMPRENDIMIENTO <br> EMPRENDE PRO MUJER</h3>
+            <img class="imgCursos" width="320" height="240" src="../static/img/cursos3.PNG"alt="imagen curso3">
+            <p>
+              Emprende Pro Mujer ofrece un completo ecosistema para emprendedoras, desde <br> 
+              la concepción de ideas hasta la búsqueda <br> 
+              de financiamiento.
+            </p>
+            <a href="https://emprendepromujer.org/" target="_blank">Ver completo Aqui</a>
+          </div>
+        </div>
+        <div class="columnCurso">
+          <div class="img-container">
+            <h3 class="img-title">CURSO BÁSICO DE EMPRENDIMIENTO <br> EN CEREBROTE</h3>
+            <img class="imgCursos" width="320" height="240" src="../static/img/cursos4.PNG" width="320" height="240" alt="imagen curso1">
+            <p>
+              Este curso te enseñará los 4 mitos más importantes sobre el emprendimiento, <br>
+              ya sea que sea un emprendimiento <br> 
+              tradicional o una startup en línea.
+            </p>
+            <a href="https://acortar.link/gcuFY5" target="_blank">Ver completo Aqui</a>
+          </div>
+        </div>
+        <div class="columnCurso">
+          <div class="img-container">
+            <h3 class="img-title">EMPLEABILIDAD E INNOVACIÓN <br> FUNDACIÓN TELEFÓNICA</h3>
+            <img class="imgCursos" width="320" height="240" src="../static/img/cursos2.PNG" alt="imagen curso2">
+            <p>
+              Este curso de Emprendimiento esta <br> 
+              pensado para encontrar oportunidades <br> 
+              de emprendimiento, establecer negocios sostenibles y rentables.</p>
+            <a href="https://acortar.link/QvWsX8" target="_blank">Ver completo Aqui</a>
+          </div>
+        </div>
+        <div class="columCurso">
+          <div class="img-container">
+            <h3 class="img-title">CURSO DE EMPRENDIMIENTO <br> EMPRENDE PRO MUJER</h3>
+            <img class="imgCursos" width="320" height="240" src="../static/img/cursos6.PNG"alt="imagen curso3">
+            <p>
+              En este curso de emprendimiento obtendrás <br>
+              los conocimientos y herramientas necesarias <br> 
+              para transformar tus ideas en proyectos <br> 
+              sólidos y exitosos..
+            </p>
+            <a href="https://acortar.link/2drFLm" target="_blank">Ver completo Aqui</a>
+          </div>
+        </div>
+      </div>
+    
+    <footer class="footerPage">
+      <div class="newsletter">
+        <h2>Suscríbete a nuestro boletín de Noticias</h2>
+        <form class="suscripcionForm" action="mailto:maalexa24@gmail.com" method="post">
+          <input id="emailSuscrib" type="email" placeholder="Tu correo electrónico" required>
+          <button class="suscribirse" type="submit">Suscribirse</button>
+        </form>
+      </div>
+      <div class="social-media">
+        <ul class="social-icons">
+          <li><a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook"></i></a></li>
+          <li><a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a></li>
+          <li><a href="https://www.linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a></li> 
+          <li><a href="mailto:maalexa24@gmail.com"><i class="fas fa-envelope"></i></a></li>
+        </ul>
+      </div>
+      
+      <div class="copyright">
+        <small>&copy; 2024 <b>Alexandra Santa Muñoz</b> | Todos los Derechos Reservados.</small>
+      </div>
+    </footer>
+</body>
+
+</html>

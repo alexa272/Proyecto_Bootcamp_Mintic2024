@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="../static/img/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="../static/css/normalize.css">
+    <link rel="stylesheet" href="../static/css/estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-ChzDzmAA9T+yD9dwrkcYj6TF4tE0Gm57EREhN6OZwWcoVGI465nnY5D2vT6KZj01PAXqr+wc" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script defer src="../static/js/script.js"></script>
+    <script src="https://kit.fontawesome.com/b59a24b53b.js" crossorigin="anonymous"></script>
+    
+    <title>Contacto</title>
+</head>
+
+<body>
+    <header class="headerPage">
+      <a href="index.html"> <img class="logoHeader" src="../static/img/logo.png" alt="logo Empresa"></a>
+    </header>
+    <nav class="navBar">
+      <li><a href="{{ url_for('index') }}" id="index">Inicio</a></li>
+      <li><a href="{{ url_for('conocenos') }}" id="conocenos">Conócenos</a></li>
+      <li><a href="{{ url_for('cursos') }}" id="cursos">Cursos</a></li>
+      <li><a href="{{ url_for('emprendedores') }}" id="emprendedores">Emprendedores</a></li>
+      <li><a href="{{ url_for('contacto') }}" id="contacto"><span>Contacto</span></a></li>
+    </nav>
+    <section class="infoContact">
+      <h2>¿Listo para emprender? Contactanos</h2>
+      <p>
+        ¿Listo para llevar tu emprendimiento al siguiente nivel? <br>
+        ¡Hagamos juntos que tu idea vuele! <br>
+        Contáctame para una asesoría personalizada y descubre las oportunidades que te esperan. <br>
+      </p>
+    </section>
+    <section class="containerForm1">
+      <form class="formContact" action="/submit" method="POST">
+          <legend>Información de Contacto</legend>
+          <label for="nombre">Nombre:</label>
+          <input class="inputForm" type="text" id="nombre" name="nombre" required>
+
+          <label for="apellido">Apellido:</label>
+          <input class="inputForm" type="text" id="apellido" name="apellido" required>
+
+          <label for="genero">Género: </label>
+          <label class="labelGenero" for="masculino">Masculino
+          <input class="genero-option" type="radio" id="masculino" name="genero" value="masculino"></label>
+          <label class="labelGenero" for="femenino">Femenino
+          <input class="genero-option" type="radio" id="femenino" name="genero" value="femenino"></label>
+          
+          <label for="telefono">Teléfono:</label>
+          <input class="inputForm" type="tel" id="telefono" name="telefono" required>
+
+          <label for="correo">Correo electrónico:</label>
+          <input class="inputForm" type="email" id="correo" name="correo" required>
+
+          <label for="lista">Selecciona una opción:</label>
+          <select id="lista" name="lista">
+              <option value="opcion8">Seleccione una opcion</option>
+              <option value="opcion1">Elaboración y revisión de planes de negocio</option>
+              <option value="opcion2">Estrategias de SEO, SEM, redes sociales o email marketing</option>
+              <option value="opcion3">Desarrollo de identidad de marca </option>
+              <option value="opcion4">Diseño de logotipos</option>
+              <option value="opcion5">Gestión financiera</option>
+              <option value="opcion6">Metodologías ágiles para la organización</option>
+              <option value="opcion7">Acompañamiento personalizado para emprendedores</option>
+          </select>
+
+          <label for="mensaje">Mensaje:</label>
+          <textarea id="mensaje" name="mensaje"></textarea>
+
+          <button class="formButton" type="submit">Enviar</button>
+          
+      </form>
+    </section>
+    <footer class="footerPage">
+      <div class="newsletter">
+        <h2>Suscríbete a nuestro boletín de Noticias</h2>
+        <form class="suscripcionForm" action="mailto:maalexa24@gmail.com" method="post">
+          <input id="emailSuscrib" name="email" type="email" placeholder="Tu correo electrónico" required>
+          <button class="suscribirse" type="submit">Suscribirse</button>
+        </form>
+      </div>
+      
+      <div class="social-media">
+        <ul class="social-icons">
+          <li><a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook"></i></a></li>
+          <li><a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a></li>
+          <li><a href="https://www.linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a></li> 
+          <li><a href="mailto:maalexa24@gmail.com"><i class="fas fa-envelope"></i></a></li>
+          </ul>
+      </div>
+      
+      <div class="copyright">
+        <small>&copy; 2024 <b>Alexandra Santa Muñoz</b> | Todos los Derechos Reservados.</small>
+      </div>
+      </footer>
+</body>
+
+</html>
+
+

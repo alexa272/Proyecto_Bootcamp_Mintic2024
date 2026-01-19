@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="../static/img/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="../static/css/normalize.css">
+    <link rel="stylesheet" href="../static/css/estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-ChzDzmAA9T+yD9dwrkcYj6TF4tE0Gm57EREhN6OZwWcoVGI465nnY5D2vT6KZj01PAXqr+wc" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script defer src="../static/js/script.js"></script>
+    <script src="https://kit.fontawesome.com/b59a24b53b.js" crossorigin="anonymous"></script>
+    
+    <title>Conócenos</title>
+</head>
+
+<body>
+    <header class="headerPage">
+      <a href="index.html"> <img class="logoHeader" src="../static/img/logo.png" alt="logo Empresa"></a>
+    </header>
+    <nav class="navBar">
+      <li><a href="{{ url_for('index') }}" id="index">Inicio</a></li>
+      <li><a href="{{ url_for('conocenos') }}" id="conocenos"><span>Conócenos</span></a></li>
+      <li><a href="{{ url_for('cursos') }}" id="cursos">Cursos</a></li>
+      <li><a href="{{ url_for('emprendedores') }}" id="emprendedores">Emprendedores</a></li>
+      <li><a href="{{ url_for('contacto') }}" id="contacto">Contacto</a></li>
+    </nav>
+
+    <h1 class="title1">Conócenos</h1>
+
+    <section class="conocenos">
+      <h2 class="conocenosTitle">Nuestra Historia:</h2>
+      <div class="row">
+        <div class="column">
+            <img src="../static/img/equipoN.jpg" width="350px" height="250px" alt="Equipo">
+        </div>
+        <div class="column">
+            <p class="textoParrafo">
+              "Desde siempre he sido un soñadora. Me imaginaba con crear mi propio negocio y marcar 
+              una diferencia en el mundo. Sin embargo, fue al presenciar el cierre de un negocio local 
+              que admiraba mucho cuando me  di cuenta de la importancia de contar con las herramientas 
+              adecuadas para emprender. Motivada por esta experiencia, decidi crear esta pagina para poder 
+              ayudar a otros a construir negocios sólidos y duraderos."
+            </p>
+        </div>
+      </div>
+      <h2 class="conocenosTitle">Misión:</h2>
+      <div class="row">
+        <div class="column">
+            <img src="../static/img/equipoG.jpg" width="350px" height="250px" alt="Equipo">
+        </div>
+        <div class="column">
+            <p class="textoParrafo">
+              Ser el aliado estratégico de los emprendedores, proporcionándoles la guía y el apoyo 
+              necesarios para superar los desafíos y alcanzar sus metas empresariales.
+            </p>
+        </div>
+      </div>
+
+      <h2 class="conocenosTitle">Visión:</h2>
+      <div class="row">
+        <div class="column">
+            <img src="../static/img/emprendedora.jpg" width="350px" height="250px" alt="Equipo">
+        </div>
+        <div class="column">
+            <p class="textoParrafo">
+              Convertirnos en el impulsor de un ecosistema emprendedor fuerte y dinámico, 
+              generando un impacto positivo en la economía y la sociedad.
+            </p>
+        </div>
+      </div>
+
+      <h2 class="conocenosTitle">Objetivos:</h2>
+      <p class="textoParrafo">
+        1. Proporcionar información clara sobre los conceptos básicos del emprendimiento. <br>
+        2. Ofrecer guías prácticas para emprendedores. <br>
+        3. Compartir historias de éxito de emprendedores para fomentar una mentalidad emprendedora en los usuarios. <br>
+        4. Crear una comunidad de emprendedores para interactuar, compartir experiencias, networking y encontrar colaboradores. <br>
+        5. Conectar a los emprendedores con inversores, mentores y otras oportunidades de negocio. <br>
+      </p>
+    </section>
+
+    <section class="graficoTorta">
+
+      <h1 class="titleGrafica">Gráfica de Porcentaje de personas que ingresan a la pagina </h1>
+      <img src="/static/edades.png" alt="Gráfica de Torta" width="600" height="400">
+      <p>
+        esta estadistica esta orientada directamente con las <br>
+        personas que acceden a consultar algun servicio en la pagina web
+      </p>
+    
+    </section>
+
+    <h2 class="conocenosTitle">Nuestro Equipo:</h2>
+      <p class="textoParrafo">
+        Nuestro equipo está compuesto por un grupo de apasionados expertos en emprendimiento, 
+        cada uno con una amplia experiencia en su campo. Juntos, ofrecemos un ecosistema de apoyo 
+        completo para que los emprendedores puedan alcanzar sus metas.
+      </p>
+    <section class="conocenosTexto">
+      
+      <div class="equipo-container">
+        <div class="miembro-equipo">
+          <h3 class="conocenosEquipo">Eduardo Contreras</h3>
+          <img class="equipo" src="../static/img/equipo1.jpg" alt="Eduardo Contreras">
+          <p class="infoMentor">
+          <span>Mentor:</span> Emprendedor serial con más de 10 años de experiencia en la industria tecnológica.
+          </p>
+        </div>
+      </div>
+      <div class="equipo-container">
+        <div class="miembro-equipo">
+          <h3 class="conocenosEquipo">Leidy Lotero</h3>
+          <img class="equipo" src="../static/img/equipo2.jpg" alt="Eduardo Contreras">
+          <p class="infoMentor">
+          </span> Coach de Negocios: </span>Especialista en desarrollo personal y profesional, con una maestría en Psicología Positiva.
+          </p>
+        </div>
+      </div>
+      <div class="equipo-container">
+        <div class="miembro-equipo">
+          <h3 class="conocenosEquipo">Jesús David Andrade</h3>
+          <img class="equipo" src="../static/img/equipo3.jpg" alt="Eduardo Contreras">
+          <p class="infoMentor">
+          <span>Experto en Marketing Digital: </span>Con más de 5 años de experiencia en estrategias de marketing online.
+          </p>
+        </div>
+      </div>
+      <div class="equipo-container">
+        <div class="miembro-equipo">
+            <h3 class="conocenosEquipo">Jenifer Aguilera</h3>
+            <img class="equipo" src="../static/img/equipo4.jpg" alt="Eduardo Contreras">
+            <p class="infoMentor">
+            <span>Community Manager: </span> Encargada de crear y gestionar nuestra comunidad online de emprendedores.
+            </p>
+          </div>
+      </div>
+    </section>
+
+    <!-- Testimonios -->
+    <h1 class="title1">Testimonios de nuestros Aprendices</h1>
+    <section class="testimonios">
+      
+      <main>
+        <article class="card card-1">
+          <div class="card__head">
+            <img src="../static/img/imageDaniel.jpg" alt="">
+            <div class="card__user">
+              <div class="name">FocusTech</div>
+              <p class="titleTes">
+                Daniel Rodríguez 
+              </p>
+            </div>
+          </div>
+          <div class="card__heading">
+            Gerente de Marketing Digital en FocusTech
+          </div>
+          <p class="card__detail">
+            "Gracias a la asesoría en SEO de Impulsando Emprendimientos, hemos logrado mejorar 
+            significativamente nuestra visibilidad en Google. Nuestro sitio web 
+            ahora aparece en las primeras posiciones de búsqueda para nuestras 
+            palabras clave más importantes, lo que ha generado un aumento del 
+            30% en el tráfico orgánico y un incremento en nuestras ventas en línea."
+          </p>
+        </article>
+        <article class="card card-2">
+          <div class="card__head">
+            <img src="../static/img/imagePedro.jpg" alt="">
+            <div class="card__user">
+              <div class="name">SaborNativo</div>
+              <p class="titleTes">Pedro Gómez</p>
+            </div>
+          </div>
+          <div class="card__heading">
+            Fundador de SaborNativo
+          </div>
+          <p class="card__detail">
+            "La elaboración de nuestro plan de negocio con Impulsando emprendimientos fue fundamental 
+            para obtener la financiación que necesitábamos para lanzar nuestro producto 
+            al mercado. La metodología utilizada nos permitió visualizar claramente 
+            nuestro modelo de negocio y establecer metas realistas." 
+          </p>
+        </article>
+        <article class="card card-3">
+          <div class="card__head">
+            <img src="../static/img/imageMaria.jpg" alt="">
+            <div class="card__user">
+              <div class="name">EcoMuebles</div>
+              <p class="titleTes">Ana Martínez</p>
+            </div>
+          </div>
+          <div class="card__heading">
+            Diseñadora y Fundadora de EcoMuebles
+          </div>
+          <p class="card__detail">
+            "El acompañamiento personalizado que recibimos de impulsando Emprendimientos 
+            fue invaluable. Gracias a sus consejos y herramientas, pudimos desarrollar una 
+            identidad de marca sólida y coherente, lo que nos ha permitido conectar 
+            de manera más efectiva con nuestro público objetivo."
+          </p>
+        </article>
+        <article class="card card-4">
+          <div class="card__head">
+            <img src="../static/img/imageSofia.jpg" alt="">
+            <div class="card__user">
+              <div class="name">YogaZen</div>
+              <p class="titleTes">Sofía Fernández</p>
+            </div>
+          </div>
+          <div class="card__heading">
+            Instructora de Yoga y Dueña de YogaZen
+          </div>
+          <p class="card__detail">
+            "La implementación de estrategias de email marketing nos permitió mantenernos en contacto con nuestros 
+            clientes y fidelizarlos. Gracias a las herramientas y consejos de Impulsando Emprendimientos, hemos aumentado nuestra 
+            base de datos de suscriptores y generado más ventas."
+          </p>
+        </article>       
+      </main>
+  </section> 
+  
+    <footer class="footerPage">
+      <div class="newsletter">
+        <h2>Suscríbete a nuestro boletín de Noticias</h2>
+        <form class="suscripcionForm" action="mailto:maalexa24@gmail.com" method="post">
+          <input id="emailSuscrib" name="email" type="email" placeholder="Tu correo electrónico" required>
+          <button class="suscribirse" type="submit">Suscribirse</button>
+        </form>
+      </div>
+      
+      <div class="social-media">
+        <ul class="social-icons">
+          <li><a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook"></i></a></li>
+          <li><a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a></li>
+          <li><a href="https://www.linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a></li> 
+          <li><a href="mailto:maalexa24@gmail.com"><i class="fas fa-envelope"></i></a></li>
+        </ul>
+      </div>
+      
+      <div class="copyright">
+        <small>&copy; 2024 <b>Alexandra Santa Muñoz</b> | Todos los Derechos Reservados.</small>
+      </div>
+    </footer>
+</body>
+
+</html>

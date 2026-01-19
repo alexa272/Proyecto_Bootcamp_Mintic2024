@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="../static/img/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="../static/css/normalize.css">
+    <link rel="stylesheet" href="../static/css/estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-ChzDzmAA9T+yD9dwrkcYj6TF4tE0Gm57EREhN6OZwWcoVGI465nnY5D2vT6KZj01PAXqr+wc" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script defer src="../static/js/script.js"></script>
+    <script src="https://kit.fontawesome.com/b59a24b53b.js" crossorigin="anonymous"></script>
+    
+    <title>Emprendedores</title>
+</head>
+
+<body>
+    <header class="headerPage">
+      <a href="index.html"><img class="logoHeader" src="../static/img/logo.png" alt="logo Empresa"></a>
+    </header>
+    <nav class="navBar">
+      <li><a href="{{ url_for('index') }}" id="index">Inicio</a></li>
+      <li><a href="{{ url_for('conocenos') }}" id="conocenos">Conócenos</a></li>
+      <li><a href="{{ url_for('cursos') }}" id="cursos">Cursos</a></li>
+      <li><a href="{{ url_for('emprendedores') }}" id="emprendedores"><span>Emprendedores<span></a></li>
+      <li><a href="{{ url_for('contacto') }}" id="contacto">Contacto</a></li>
+    </nav>
+      <section  class="infoContact">
+        <h2 class="tituloCursos">MENTES EMPRENDEDORAS</h2>
+          <p>
+            Descubre las apasionantes historias detrás de emprendedores que desafiaron límites <br> 
+            y construyeron sus sueños. ¡Inspírate con sus trayectorias y encuentra la motivación <br>
+            para alcanzar tus metas!
+          </p>
+      </section>
+      
+        <div class="containerEmp">
+          <div class="columnEmp">
+            <div class="video-container">
+              <h3 class="video-title">Historia de Melanie Perkins</h3>
+              <iframe width="400" height="315" src="https://www.youtube.com/embed/rFKLusm-mrY?si=fNTH2mYdv350glOQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              <p class="video-text">
+                Rechazaron Su Proyecto y Se Hizo Millonaria, <br> 
+                Canva la empresa que revolucionó la industria <br> 
+                del diseño gráfico.
+              </p>
+              <a href="https://acortar.link/xI3dLB" target="_blank">Ver en YouTube</a>
+            </div>
+          </div>
+          <div class="columnEmp">
+            <div class="video-container">
+              <h3 class="video-title">HISTORIA DE ROBERTO GÓMEZ BOLAÑOS</h3>
+              <iframe width="400" height="315" src="https://www.youtube.com/embed/93O9GRtg5tQ?si=_f4e0lQyrxd6d0r9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              <p class="video-text">
+                Joven guionista Mexicano crea icónico programa de humor que trasciende fronteras y generaciones y conquista a latinoamerica
+              </p>
+              <a href="https://www.youtube.com/watch?v=jKqwfQuQjUI&ab_channel=NegociosyEmprendimiento" target="_blank">Ver en YouTube</a>
+            </div>
+          </div>
+          <div class="columnEmp">
+            <div class="video-container">
+              <h3 class="video-title">HISTORIA DE WALT DISNEY</h3>
+              <iframe width="400" height="315" src="https://www.youtube.com/embed/doRWdWb3FZw?si=ZAeeZx1CS4sQi4aH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              <p class="video-text">
+                La historia de Walt Disney, el emprendedor que construyó el más grande imperio de la industria del entretenimiento a nivel global.
+              </p>
+              <a href="https://www.youtube.com/embed/tu_cuarto_video_id" target="_blank">Ver en YouTube</a>
+            </div>
+          </div>
+          <div class="columnEmp">
+            <div class="video-container">
+              <h3 class="video-title">HISTORIA DE BILL GATES</h3>
+              <iframe width="400" height="315" src="https://www.youtube.com/embed/DNVx_TWRSew?si=dgUWM0hufVfOAgzm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              <p class="video-text">
+                Bill Gates, genio autodidacta, revolucionó la tecnología, acumuló una inmensa fortuna y ahora dedica su vida a mejorar el mundo a través de filantropía.
+              </p>
+              <a href="https://acortar.link/a33BYx" target="_blank">Ver en YouTube</a>
+            </div>
+          </div>
+          <div class="columnEmp">
+            <div class="video-container">
+              <h3 class="video-title">HISTORIA DE MARK ZUCKERBERG</h3>
+              <iframe width="400" height="315" src="https://www.youtube.com/embed/JHRNCiQ0oiA?si=rhp-kPovI1qCzXzA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              <p class="video-text">
+                A los 23 años, un multimillonario con una red social | La persona que fundó Facebook, Mark Zuckerberg
+              </p>
+              <a href="https://www.youtube.com/watch?v=jKqwfQuQjUI&ab_channel=NegociosyEmprendimiento" target="_blank">Ver en YouTube</a>
+            </div>
+          </div>
+          <div class="columnEmp">
+            <div class="video-container">
+              <h3 class="video-title">HISTORIA DE HENRY FORD</h3>
+              <iframe width="400" height="315" src="https://www.youtube.com/embed/ZhTRY6fbHto?si=jWRHQoA9u3B0qdkb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              <p class="video-text">
+                Un joven Henry Ford revolucionó la industria automotriz al hacer los coches accesibles a todos, convirtiéndose en uno de los hombres más ricos de su época.
+              </p>
+              <a href="https://www.youtube.com/embed/tu_cuarto_video_id" target="_blank">Ver en YouTube</a>
+            </div>
+          </div>
+          <div class="columnEmp">
+            <div class="video-container">
+              <h3 class="video-title">HISTORIA DE HARLAND SANDERS</h3>
+              <iframe width="400" height="315" src="https://www.youtube.com/embed/_E0wpHpPkjA?si=0Tvwm5c-XBtQQFA3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              <p class="video-text">
+                También conocido como El "Coronel" Sanders, fue el fundador de Kentucky Fried Chicken (KFC) y un exitoso empresario que siempre buscó hacer su sueño realidad. 
+              </p>
+              <a href="https://acortar.link/63G7Jz" target="_blank">Ver en YouTube</a>
+            </div>
+          </div>
+          <div class="columnEmp">
+            <div class="video-container">
+              <h3 class="video-title"> HISTORIA DE LUISA CHIMÁ </h3>
+              <iframe width="400" height="315" src="https://www.youtube.com/embed/SIiTVedVGvg?si=f-yY-qgdfgBVmZPQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              <p class="video-text">
+                Vendiendo productos de belleza, <br> generó más de $17 millones de dolares.
+              </p>
+              <a href="https://acortar.link/lOfToV" target="_blank">Ver en YouTube</a>
+            </div>
+          </div>
+          <div class="columnEmp">
+            <div class="video-container">
+              <h3 class="video-title">HISTORIA DE CAROLINA OSORIO</h3>
+              <iframe width="400" height="315" src="https://www.youtube.com/embed/neAMLZ94-ig?si=u950tpvulvAlejhS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              <p class="video-text">
+                La historia detrás de la creación de Parchita, la marca de moda que genera millones de dólares en bolsos, fue narrada por Caro Osorio.
+              </p>
+              <a href="https://acortar.link/1fL9GM" target="_blank">Ver en YouTube</a>
+            </div>
+          </div>
+          <div class="columnEmp">  
+            <div class="video-container">
+              <h3 class="video-title">HISTORIA DE CAMILA ORREGO</h3>
+              <iframe width="400" height="315" src="https://www.youtube.com/embed/V3VRI5Vz1W0?si=9WQ3S7XPcvFdEvxg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              <p class="video-text">
+                Camila Orrego cuenta la historia de cómo comenzó vendiendo maquillaje en redes sociales y ahora vende 6 millones de unidades.
+              </p>
+              <a href="https://acortar.link/lI6KAF" target="_blank">Ver en YouTube</a>
+            </div>
+          </div>
+          <div class="columnEmp">
+            <div class="video-container">
+              <h3 class="video-title">MATIAS LEIVA: CREADOR DE LA INSOLENCIA</h3>
+              <iframe width="400" height="315" src="https://www.youtube.com/embed/mw0rVERvpo8?si=u_Iq3oUXBv-OsRmo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              <p class="video-text">Matías Leiva ganó un millón de dólares. Invirtiendo tan solo $10 dolares.</p>
+              <a href="https://www.youtube.com/watch?v=mw0rVERvpo8&ab_channel=NegociosyEmprendimiento" target="_blank">Ver en YouTube</a>
+            </div>
+          </div>
+          <div class="columnEmp">
+            <div class="video-container">
+              <h3 class="video-title">ALEJANDRO RODRIGUEZ</h3>
+              <iframe width="400" height="315" src="https://www.youtube.com/embed/jKqwfQuQjUI?si=1ttGdHjC27bSNfRb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              <p class="video-text">
+                Paso de vender dulces en la escuela a construir un imperio de 
+                empanadas con cinco locales, más de 80 empleados y ganancias millonarias, gracias a su perseverancia 
+                y visión empresarial.
+              </p>
+              <a href="https://www.youtube.com/watch?v=jKqwfQuQjUI&ab_channel=NegociosyEmprendimiento" target="_blank">Ver en YouTube</a>
+            </div>
+          </div>
+          
+        </div>
+
+        
+    <footer class="footerPage">
+      <div class="newsletter">
+        <h2>Suscríbete a nuestro boletín de Noticias</h2>
+        <form class="suscripcionForm" action="mailto:maalexa24@gmail.com" method="post">
+          <input id="emailSuscrib" type="email" placeholder="Tu correo electrónico" required>
+          <button class="suscribirse" type="submit">Suscribirse</button>
+        </form>
+      </div>
+      
+      <div class="social-media">
+        <ul class="social-icons">
+          <li><a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook"></i></a></li>
+          <li><a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a></li>
+          <li><a href="https://www.linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a></li> 
+          <li><a href="mailto:maalexa24@gmail.com"><i class="fas fa-envelope"></i></a></li>
+        </ul>
+      </div>
+      <div class="copyright">
+        <small>&copy; 2024 <b>Alexandra Santa Muñoz</b> | Todos los Derechos Reservados.</small>
+      </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="../static/img/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="../static/css/normalize.css">
+    <link rel="stylesheet" href="../static/css/estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-ChzDzmAA9T+yD9dwrkcYj6TF4tE0Gm57EREhN6OZwWcoVGI465nnY5D2vT6KZj01PAXqr+wc" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script defer src="../static/js/script.js"></script>
+    <script src="https://kit.fontawesome.com/b59a24b53b.js" crossorigin="anonymous"></script>
+    
+    <title>Inicio</title>
+</head>
+
+<body>
+    <header class="headerPage">
+      <a href="index.html"> <img class="logoHeader" src="../static/img/logo.png" alt="logo Empresa"></a>
+    </header>
+    <nav class="navBar">
+      <li><a href="{{ url_for('index') }}" id="index"><span>Inicio</span></a></li>
+      <li><a href="{{ url_for('conocenos') }}" id="conocenos">Conócenos</a></li>
+      <li><a href="{{ url_for('cursos') }}" id="cursos">Cursos</a></li>
+      <li><a href="{{ url_for('emprendedores') }}" id="emprendedores">Emprendedores</a></li>
+      <li><a href="{{ url_for('contacto') }}" id="contacto">Contacto</a></li>
+    </nav>
+ 
+    <section class="sliderContainer">
+      <div class="container-slider">
+        <div class="slider" id="slider">
+          <div class="slider__section">
+            <a href="https://acortar.link/cVeQVe" target="_blank">
+              <img src="../static/img/carrusel1.PNG" class="slider__img" alt="Foto Linkedin: Jean Kang"  title="4 tips para ganar US$20K. clic y Lee aquí">
+            </a>
+          </div>
+          <div class="slider__section">
+            <a href="https://acortar.link/rcelrW" target="_blank">
+              <img src="../static/img/carrusel2.PNG" class="slider__img" alt="Foto: Andrea Piacquadio / Pexels"  title="Ofrece 10K becas para emprendedores. clic y Lee aquí">
+            </a>
+          </div>          
+          <div class="slider__section">
+            <a href="https://acortar.link/BuYpdm" target="_blank">
+              <img src="../static/img/carrusel3.PNG" class="slider__img" alt="Foto: Óscar Pérez"  title="6K créditos para emprendedores. clic y Lee aquí">
+            </a>
+          </div>          
+          <div class="slider__section">
+            <a href="https://acortar.link/IElxkD" target="_blank">
+              <img src="../static/img/carrusel4.PNG" class="slider__img" alt="Foto: Freepik / Edutech Henry"  title="2000 becas para programar. clic y Lee aquí">
+            </a>
+          </div>        
+        </div>
+        <div class="slider__btn slider__btn__right" id="btn_right">&#62;</div>
+        <div class="slider__btn slider__btn__left" id="btn_left">&#60;</div>
+      </div>
+    </section>
+
+      <section class="container">
+        <!-- GRAFICO DE AREA -->
+        <section class="columna1">
+          <h2 class="titleGrafica">Serie de emprendedores establecidos en Colombia Entre 2006 y 2018</h2>
+          <img src="/static/graficoLineal.png" alt="Gráfica de Líneas"  width="600" height="400">
+          <p class="ComentGraf">Gráfico 1. Fuente: Datos GEM (2019), cálculos de los autores. <br>
+            <a href="https://lewisquintero.com/wp-content/uploads/2020/03/Panorama-del-emprendimiento.pdf" target="_blank">Haz clic aqui para conocer mas del estudio</a>
+          </p>
+
+        </section>
+
+        <section class="columna2">
+          <!-- GRAFICO DE TORTA -->
+          <div class="fila1">
+            <p>
+              <h2 class="titleGrafica">RESULTADOS DE ENCUESTA SEMANAL</h2>
+              <p>Gráfico 2.</p>
+              <img src="/static/graficoTorta.png" alt="Grafica de torta" width="600" height="400" text-align:"center">            
+            </p>
+          </div>
+
+          <!-- ENCUESTA SEMANAL -->
+          <section class="fila2">
+            <form class="formEncuesta" action="/submit" method="POST">
+              <legend>Encuesta Semanal</legend>
+                <p class="pregunta">¿Qué tipo de financiamiento buscas para tu emprendimiento?</p>
+                <div class="opcionRes">
+                  <label for="financiamiento">
+                  <input type="radio" id="inversionSemilla" name="financiamiento" value="Inversión de Capital Semilla">
+                  Inversión de capital semilla
+                  </label>
+                </div>
+                <div class="opcionRes">  
+                  <label for="financiamiento">
+                  <input type="radio" id="prestamo" name="financiamiento" value="Prestamos Bancarios">
+                    Préstamos bancarios
+                  </label>
+                </div>
+                <div class="opcionRes">
+                  <label for="financiamiento">
+                  <input type="radio" id="crowdfunding" name="financiamiento" value="Crowdfunding">
+                  Crowdfunding
+                  </label>    
+                </div>
+                <div class="opcionRes">
+                  <label for="financiamiento">
+                  <input type="radio" id="autofinanciamiento" name="financiamiento" value="Autofinanciamiento">
+                  Autofinanciamiento
+                  </label>
+                </div>
+                <div class="opcionRes">
+                  <label for="financiamiento">
+                  <input type="radio" id="otro" name="financiamiento" value="Otro">
+                  Otro
+                  </label>
+                </div>
+                <input type="submit" value="Enviar" class="btnEnc">
+            </form>  
+          </section>
+        </section>
+      </section>
+
+    <footer class="footerPage">
+        <div class="newsletter">
+          <h2>Suscríbete a nuestro boletín de Noticias</h2>
+          <form class="suscripcionForm" action="mailto:maalexa24@gmail.com" method="post">
+            <input id="emailSuscrib" name="email" type="email" placeholder="Tu correo electrónico" required>
+            <button class="suscribirse" type="submit">Suscribirse</button>
+          </form>
+        
+        </div>
+      
+        <div class="social-media">
+            <ul class="social-icons">
+                <li><a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook"></i></a></li>
+                <li><a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a></li>
+                <li><a href="https://www.linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a></li> 
+                <li><a href="mailto:maalexa24@gmail.com"><i class="fas fa-envelope"></i></a></li>
+            </ul>
+        </div>
+      
+        <div class="copyright">
+          <small>&copy; 2024 <b>Alexandra Santa Muñoz</b> | Todos los Derechos Reservados.</small>
+        </div>
+      </footer>
+</body>
+
+</html>
